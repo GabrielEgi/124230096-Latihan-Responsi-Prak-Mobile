@@ -7,7 +7,9 @@ import 'package:latres/screens/profil.dart';
 import 'menu_page.dart';
 import 'package:latres/screens/favorite_screen.dart';
 class MainScreen extends StatefulWidget {
-  const MainScreen({super.key});
+  const MainScreen({super.key, required this.username});
+
+  final String username;
 
   @override
   State<MainScreen> createState() => _MainScreenState();

@@ -59,6 +59,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
         title: const Text('Profil Pengguna'),
         backgroundColor: Colors.blueAccent,
         centerTitle: true,
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.logout),
+            onPressed: () => _logout(context),
+          ),
+        ],
       ),
       body: username == null
           ? const Center(child: CircularProgressIndicator())
